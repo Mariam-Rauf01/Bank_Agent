@@ -1,0 +1,14 @@
+{
+  "name": "bank-agent-project",
+  "version": "1.0.0",
+  "description": "Bank Agent Mini Project with Guardrails and Handoff Agents",
+  "main": "main.py",
+  "scripts": {
+    "start": "python main.py",
+    "test": "python test_bank_agent.py"
+  },
+  "dependencies": {
+    "openai": ">=1.0.0",
+    "python-dotenv": ">=1.0.0"
+  }
+}
